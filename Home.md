@@ -1,1 +1,1 @@
-Welcome to the ToDo wiki!
+**Cómo configurar el entorno de programación -> https://github.com/PeumaHue/TePaUnDa/wiki/Configuraci%C3%B3n-del-entorno-de-programaci%C3%B3n**
