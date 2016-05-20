@@ -3,7 +3,6 @@
 1. Editar el archivo C:\Bitnami\wampstack-5.6.19-0\apache2\conf\httpd.conf , descomentando la línea Include conf/extra/httpd-vhosts.conf :
 
 `# Virtual hosts`
-
 `Include conf/extra/httpd-vhosts.conf`
 
 2. Agregar al final del archivo C:\Bitnami\wampstack-5.6.19-0\apache2\conf\extra\httpd-vhosts.conf, las siguientes lineas:
@@ -29,7 +28,6 @@
     `ErrorLog "logs/yaftekun.local-error.log"`
 
     `CustomLog "logs/yaftekun.local-access.log" common`
-
 `</VirtualHost>`
 
 3. Editar el archivo C:\WINDOWS\system32\drivers\etc\hosts agreando la siguiente línea al final:
