@@ -15,15 +15,15 @@
 
     `ServerName yaftekun.local`
 
-	`<Directory "[RUTA DEL REPOSITORIO DEL GIT]/yaftekun/app">	`
+	`<Directory "[RUTA DEL REPOSITORIO DEL GIT]/yaftekun/app">`
 
 		`AllowOverride All`
 
 		`Require all granted`
 
-		`Allow from all		`
+		`Allow from all	`
 
-	`</Directory>	`
+	`</Directory>`
 
     `ErrorLog "logs/yaftekun.local-error.log"`
 
