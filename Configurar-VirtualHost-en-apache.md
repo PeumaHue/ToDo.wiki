@@ -9,25 +9,24 @@
 2. Agregar al final del archivo C:\Bitnami\wampstack-5.6.19-0\apache2\conf\extra\httpd-vhosts.conf, las siguientes lineas:
 
 `<VirtualHost *:8080>`
-     `ServerAdmin webmaster@dummy-host2.example.com`
+     ServerAdmin webmaster@dummy-host2.example.com
 
-     `DocumentRoot "[RUTA DEL REPOSITORIO DEL GIT]/yaftekun/app"`
+     DocumentRoot "[RUTA DEL REPOSITORIO DEL GIT]/yaftekun/app"
 
-     `ServerName yaftekun.local`
+     ServerName yaftekun.local
 
- 	`<Directory "[RUTA DEL REPOSITORIO DEL GIT]/yaftekun/app">`
+ 	<Directory "[RUTA DEL REPOSITORIO DEL GIT]/yaftekun/app">
 
- 		`AllowOverride All`
+ 		AllowOverride All
 
- 		`Require all granted`
+ 		Require all granted
 
- 		`Allow from all	`
+ 		Allow from all
+ 	</Directory>
 
- 	`</Directory>`
+     ErrorLog "logs/yaftekun.local-error.log"
 
-     `ErrorLog "logs/yaftekun.local-error.log"`
-
-     `CustomLog "logs/yaftekun.local-access.log" common`
+     CustomLog "logs/yaftekun.local-access.log" common
 
  `</VirtualHost>`
 
