@@ -3,6 +3,7 @@
 1. Editar el archivo C:\Bitnami\wampstack-5.6.19-0\apache2\conf\httpd.conf , descomentando la línea Include conf/extra/httpd-vhosts.conf :
 
 `# Virtual hosts`
+
 `Include conf/extra/httpd-vhosts.conf`
 
 2. Agregar al final del archivo C:\Bitnami\wampstack-5.6.19-0\apache2\conf\extra\httpd-vhosts.conf, las siguientes lineas:
