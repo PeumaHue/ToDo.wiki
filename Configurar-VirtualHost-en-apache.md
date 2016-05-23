@@ -40,3 +40,5 @@
 5) Ingresar al eclipse y eliminar el proyecto (previo backup si habia cambios)
 
 6) Seleccionar la opción File -> Import -> General -> Existing Projects into Workspace, seleccionar la ruta [RUTA DEL REPOSITORIO DEL GIT]/yaftekun/app y finish
+
+7) Abrir IE, ir a Herramientas -> opciones de internet -> Conexiones -> Configuración de LAN -> Opciones Avanzadas -> Excepciones, agregar yaftekun.local y guardar cambios
