@@ -2,4 +2,6 @@
 
 **Conexión remota a MySQL ->** https://github.com/PeumaHue/ToDo/wiki/Conexion-remota-a-MySQL
 
+**Configurar VirtualHost en apache ->** https://github.com/PeumaHue/ToDo/wiki/Configurar-VirtualHost-en-apache
+
 **Guia de estilo para programar en PHP ->** http://www.codeigniter.com/user_guide/general/styleguide.html
