@@ -38,6 +38,3 @@
 4. Reiniciar el apache.
 5. Ingresar al eclipse y eliminar el proyecto (previo backup si habia cambios)
 6. Seleccionar la opción File -> Import -> General -> Existing Projects into Workspace, seleccionar la ruta [RUTA DEL REPOSITORIO DEL GIT]/yaftekun/app y finish
-7. Editar el archivo application/config/config.php cambiando la línea $config['base_url'] por :
-
-`$config['base_url'] = 'http://yaftekun.local:8080';`
