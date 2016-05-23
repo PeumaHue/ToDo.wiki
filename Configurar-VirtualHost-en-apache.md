@@ -41,4 +41,6 @@
 
 6) Seleccionar la opción File -> Import -> General -> Existing Projects into Workspace, seleccionar la ruta [RUTA DEL REPOSITORIO DEL GIT]/yaftekun/app y finish
 
+7) Ir a Window -> Preferences -> PHP -> Servers -> Editar el Default PHP Web Server, cambiar la Base URL por http://yaftekun.local:8080 y Document Root por [RUTA DEL REPOSITORIO DEL GIT]\yaftekun\app , guardar cambios.
+
 7) Abrir IE, ir a Herramientas -> opciones de internet -> Conexiones -> Configuración de LAN -> Opciones Avanzadas -> Excepciones, agregar yaftekun.local y guardar cambios
