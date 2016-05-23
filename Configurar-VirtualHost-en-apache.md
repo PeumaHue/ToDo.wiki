@@ -31,7 +31,7 @@
 
  `</VirtualHost>`
 
-3. Editar el archivo C:\WINDOWS\system32\drivers\etc\hosts agreando la siguiente línea al final:
+3. Editar el archivo C:\WINDOWS\system32\drivers\etc\hosts (con permiso de administrador) agreando la siguiente línea al final:
 
 `127.0.0.1 			yaftekun.local`
 
