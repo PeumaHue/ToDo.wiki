@@ -5,3 +5,5 @@
 **Configurar VirtualHost en apache ->** https://github.com/PeumaHue/ToDo/wiki/Configurar-VirtualHost-en-apache
 
 **Guia de estilo para programar en PHP ->** http://www.codeigniter.com/user_guide/general/styleguide.html
+
+**Libreria para autocompletar ->** https://github.com/PeumaHue/ToDo/wiki/Libreria-para-autocomplete
